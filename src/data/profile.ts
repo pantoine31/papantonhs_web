@@ -4,5 +4,5 @@ export const profile = {
   emails: ["antonhspap@icloud.com", "apapako@netcompany.com"],
   linkedin: "https://www.linkedin.com/in/papantonios/",
   github: "https://github.com/pantoine31",
-  cv: "/pdfs/papakonstantinou_cv.pdf",
+  cv: "/pdfs/Antonis_Papakonstantinou_CV.pdf",
 } as const;
