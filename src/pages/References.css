@@ -1,0 +1,48 @@
+.doc-section {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.doc-section + .doc-section {
+  margin-top: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.doc-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.doc-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+  padding: 0.8rem 0;
+}
+
+.doc-list li + li {
+  border-top: 1px dashed var(--border);
+}
+
+.doc-list a {
+  font-weight: 500;
+  font-size: 1.02rem;
+}
+
+.doc-list__sub {
+  grid-column: 1;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.doc-list__pdf {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}

@@ -1,82 +1,56 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { useEffect, useState } from "react";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
-import { get } from "./util/http";
-import type { BlogPost } from "./components/BlogPost";
-import BlogPosts from "./components/BlogPost";
-import BlogPostDetail from "./components/BlogPostDetail";
+import { usePosts } from "./hooks/usePosts";
+import { useLanguage } from "./i18n/context";
+import LanguageProvider from "./i18n/LanguageProvider";
 import Navbar from "./components/Navbar";
-import About from "./components/About";
-import Contact from "./components/Contact";
-import Proff from "./components/Proff";
-import Footer from './components/Footer';
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+import Home from "./pages/Home";
+import PostPage from "./pages/PostPage";
+import About from "./pages/About";
+import Career from "./pages/Career";
+import References from "./pages/References";
+import Contact from "./pages/Contact";
+import NotFound from "./pages/NotFound";
 
-
-type RawDataBlogPost = {
-  id: number;
-  author:string;
-  userId: number;
-  title: string;
-  date: string;
-  text: string;
-  description:string;
-  image?: string;
-
-}
-
-function App() {
-  const [fetchedPosts, setFetchedPosts] = useState<BlogPost[]>();
-  const [isFetching, setIsFetching] = useState(false);
-
-  useEffect(() => {
-    async function fetchPosts() {
-      setIsFetching(true);
-      const data = await get('/data/posts.json') as RawDataBlogPost[];
-
-      const blogPosts = data.map(rawPost => {
-        return {
-          id: rawPost.id,
-          author:rawPost.author,
-          title: rawPost.title,
-          date:rawPost.date,
-          description: rawPost.description,
-          text: rawPost.text
-        }
-      });
-      setIsFetching(false);
-      setFetchedPosts(blogPosts);
-    }
-    fetchPosts();
-  }, []);
+function AppShell() {
+  const postsState = usePosts();
+  const { t } = useLanguage();
 
   return (
-    <Router>
+    <BrowserRouter>
+      <ScrollToTop />
       <div className="app">
+        <a href="#main" className="skip-link">
+          {t.nav.skip}
+        </a>
         <Navbar />
-        <main className="main-content">          
-          {isFetching ? (
-            <p id="loading-fallback">Fetching Posts ...</p>
-          ) : (
-            <Routes>
-              <Route 
-                path="/" 
-                element={fetchedPosts ? <BlogPosts posts={fetchedPosts} /> : null} 
-              />
-              <Route 
-                path="/post/:id" 
-                element={fetchedPosts ? <BlogPostDetail posts={fetchedPosts} /> : null} 
-              />
-              <Route path="/about" element={<About />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="/proff" element={<Proff />} />
-            </Routes>
-          )}
+        <main id="main" className="main">
+          <Routes>
+            <Route path="/" element={<Home state={postsState} />} />
+            <Route path="/post/:id" element={<PostPage state={postsState} />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/career" element={<Career />} />
+            <Route path="/references" element={<References />} />
+            <Route path="/credentials" element={<Navigate to="/references" replace />} />
+            <Route path="/contact" element={<Contact />} />
+            {/* Old URL kept so existing links keep working. */}
+            <Route path="/proff" element={<Navigate to="/career" replace />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
         </main>
         <Footer />
       </div>
       <Analytics />
-    </Router>
+    </BrowserRouter>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <LanguageProvider>
+      <AppShell />
+    </LanguageProvider>
+  );
+}

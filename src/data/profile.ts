@@ -1,0 +1,8 @@
+export const profile = {
+  name: "Antonis Papakonstantinou",
+  brand: "Tou Pap",
+  emails: ["antonhspap@icloud.com", "apapako@netcompany.com"],
+  linkedin: "https://www.linkedin.com/in/papantonios/",
+  github: "https://github.com/pantoine31",
+  cv: "/pdfs/papakonstantinou_cv.pdf",
+} as const;

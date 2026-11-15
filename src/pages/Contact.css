@@ -1,0 +1,42 @@
+.contact-list {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.contact-list dt,
+.contact-list dd {
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.contact-list dt {
+  color: var(--muted);
+}
+
+.contact-list dd {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.contact-list a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-list dt {
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-size: 0.85rem;
+  }
+
+  .contact-list dd {
+    padding-top: 0.25rem;
+  }
+}
