@@ -2,7 +2,7 @@ const el = {
   nav: {
     articles: "Άρθρα",
     about: "Σχετικά",
-    career: "Καριέρα",
+    career: "Πορεία",
     references: "Συστάσεις",
     contact: "Επικοινωνία",
     openMenu: "Άνοιγμα μενού",

@@ -15,8 +15,8 @@ export const experience: TimelineEntry[] = [
     organization: same("Netcompany"),
     date: { el: "Σεπ 2025 – Σήμερα", en: "Sep 2025 – Present" },
     description: {
-      el: "Ανάπτυξη responsive και modular frontend components με React και TypeScript. Συνεργασία με ομάδες μέσω Git workflows και διατήρηση συνέπειας μέσω design systems.",
-      en: "Developing responsive and modular frontend components with React and TypeScript. Collaborating with teams using Git workflows and maintaining consistency through design systems.",
+      el: "Ανάπτυξη responsive και modular frontend components με React και TypeScript. Συνεργασία με ομάδες μέσω Git workflows και διατήρηση συνέπειας μέσω design systems.\nΤρέχοντα projects: Lithuanian and Greek TaxPayer System.",
+      en: "Developing responsive and modular frontend components with React and TypeScript. Collaborating with teams using Git workflows and maintaining consistency through design systems.\nCurrent projects: Lithuanian and Greek TaxPayer System.",
     },
   },
   {
