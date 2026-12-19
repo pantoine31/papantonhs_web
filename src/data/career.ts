@@ -11,12 +11,21 @@ const same = (value: string): Text => ({ el: value, en: value });
 
 export const experience: TimelineEntry[] = [
   {
+    title: same("Technology Advisory Associate"),
+    organization: same("PwC Greece · Cybersecurity & Data Protection"),
+    date: { el: "Δεκ 2026 – Σήμερα", en: "Dec 2026 – Present" },
+    description: {
+      el: "Συμβουλευτικές υπηρεσίες τεχνολογίας με αντικείμενο την κυβερνοασφάλεια, την προστασία και τη διακυβέρνηση δεδομένων.\nΤεχνολογίες: Microsoft Azure, Microsoft Purview, PySpark.",
+      en: "Technology advisory services focused on cybersecurity, data protection and data governance.\nTechnologies: Microsoft Azure, Microsoft Purview, PySpark.",
+    },
+  },
+  {
     title: same("Junior Software Engineer"),
     organization: same("Netcompany"),
-    date: { el: "Σεπ 2025 – Σήμερα", en: "Sep 2025 – Present" },
+    date: { el: "Σεπ 2025 – Δεκ 2026", en: "Sep 2025 – Dec 2026" },
     description: {
-      el: "Ανάπτυξη responsive και modular frontend components με React και TypeScript. Συνεργασία με ομάδες μέσω Git workflows και διατήρηση συνέπειας μέσω design systems.\nΤρέχοντα projects: Lithuanian and Greek TaxPayer System.",
-      en: "Developing responsive and modular frontend components with React and TypeScript. Collaborating with teams using Git workflows and maintaining consistency through design systems.\nCurrent projects: Lithuanian and Greek TaxPayer System.",
+      el: "Ανάπτυξη responsive και modular frontend components με React και TypeScript. Συνεργασία με ομάδες μέσω Git workflows και διατήρηση συνέπειας μέσω design systems.\nProjects: Lithuanian and Greek TaxPayer System.",
+      en: "Developing responsive and modular frontend components with React and TypeScript. Collaborating with teams using Git workflows and maintaining consistency through design systems.\nProjects: Lithuanian and Greek TaxPayer System.",
     },
   },
   {

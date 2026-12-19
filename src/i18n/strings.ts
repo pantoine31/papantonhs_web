@@ -13,7 +13,7 @@ const el = {
   home: {
     hello: "Γεια, είμαι ο Αντώνης.",
     intro: "Αυτή η σελίδα είναι το μέρος όπου αποθηκεύω τα άρθρα μου, τις σκέψεις μου. Γράφω συχνά για προσωπική ευχαρίστηση.",
-    work: "Δουλεύω ως Junior Software Engineer στη Netcompany.",
+    work: "Δουλεύω ως Technology Advisory Associate στην PwC Greece, στον τομέα Cybersecurity & Data Protection.",
     articles: "Τα άρθρα μου",
     sortLabel: "Ταξινόμηση",
     newest: "νεότερα",
@@ -76,7 +76,7 @@ const en: Strings = {
   home: {
     hello: "Hi, I'm Antonis.",
     intro: "This page is where I keep my articles, my thoughts. I often write just for the pleasure of it.",
-    work: "I work as a Junior Software Engineer at Netcompany.",
+    work: "I work as a Technology Advisory Associate at PwC Greece, in Cybersecurity & Data Protection.",
     articles: "My articles",
     sortLabel: "Sort",
     newest: "newest",
