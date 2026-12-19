@@ -75,8 +75,8 @@ export const education: TimelineEntry[] = [
     },
     date: { el: "Σεπ 2025 – Σήμερα", en: "Sep 2025 – Present" },
     description: {
-      el: "Π.Μ.Σ. “Πληροφοριακά Συστήματα και Υπηρεσίες” με κατεύθυνση Big Data and AI.",
-      en: "MSc programme “Information Systems and Services”, specialization in Big Data and AI.",
+      el: "Π.Μ.Σ. “Πληροφοριακά Συστήματα και Υπηρεσίες” με κατεύθυνση Big Data and AI.\nΔιπλωματική εργασία: «Ανάπτυξη Ευφυούς Πλατφόρμας Ανάλυσης Κώδικα για Κανονιστική Συμμόρφωση (GDPR, AI Act, DPIA)».\nΤο CodeComplyApp αναλύει τον κώδικα μιας εφαρμογής και ελέγχει τη συμμόρφωσή της με τον GDPR και τον AI Act, συνδυάζοντας στατική ανάλυση, δικούς μας κανόνες και γλωσσικά μοντέλα με αναζήτηση στα κείμενα των νόμων (RAG). Για κάθε εύρημα δείχνει το σχετικό άρθρο και προτείνει διόρθωση, ενώ παράγει και προσχέδιο εκτίμησης αντικτύπου (DPIA). Όπου κάτι δεν μπορεί να επαληθευτεί από τον κώδικα, το δηλώνει.",
+      en: "MSc programme “Information Systems and Services”, specialization in Big Data and AI.\nMaster Thesis: “Development of an Intelligent Code Analysis Platform for Regulatory Compliance (GDPR, AI Act, DPIA)”.\nCodeComplyApp analyses an application's source code and checks its compliance with the GDPR and the AI Act, combining static analysis, custom rules and language models with retrieval over the legal texts (RAG). For each finding it cites the relevant article and suggests a fix, and it also generates a draft Data Protection Impact Assessment (DPIA). Where something cannot be verified from the code, it says so.",
     },
   },
   {
